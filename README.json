@@ -45,11 +45,11 @@
                 "id": 51361989,
                 "language": "Python",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-28T06:51:37Z",
-                "open_issues": 28,
+                "last_commit": "2026-11-29T06:12:20Z",
+                "open_issues": 26,
                 "owner": "FPGAwars",
                 "repo": "apio",
-                "stars": 1025,
+                "stars": 1024,
                 "topics": [
                   "apio",
                   "cli",
@@ -80,7 +80,7 @@
                 "open_issues": 71,
                 "owner": "YosysHQ",
                 "repo": "icestorm",
-                "stars": 1196,
+                "stars": 1195,
                 "topics": []
               },
               "first_seen": "2026-08-28T16:41:17.611Z"
@@ -130,7 +130,7 @@
                 "open_issues": 98,
                 "owner": "open-sdr",
                 "repo": "openwifi",
-                "stars": 4889,
+                "stars": 4890,
                 "topics": [
                   "802-11",
                   "ad9361",
@@ -172,7 +172,7 @@
                 "open_issues": 44,
                 "owner": "doonny",
                 "repo": "PipeCNN",
-                "stars": 1397,
+                "stars": 1398,
                 "topics": [
                   "altera-opencl-sdk",
                   "deep-learning",
@@ -269,7 +269,7 @@
                 "open_issues": 243,
                 "owner": "keystone-engine",
                 "repo": "keystone",
-                "stars": 2666,
+                "stars": 2668,
                 "topics": [
                   "arm",
                   "arm64",
@@ -304,7 +304,7 @@
                 "open_issues": 166,
                 "owner": "uxmal",
                 "repo": "reko",
-                "stars": 2643,
+                "stars": 2645,
                 "topics": [
                   "aarch64",
                   "arm",
@@ -348,11 +348,11 @@
                 "id": 75821432,
                 "language": "LLVM",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-28T12:42:07Z",
-                "open_issues": 43237,
+                "last_commit": "2026-11-29T13:24:28Z",
+                "open_issues": 43287,
                 "owner": "llvm",
                 "repo": "llvm-project",
-                "stars": 41633,
+                "stars": 41647,
                 "topics": []
               },
               "first_seen": "2026-08-28T16:41:17.611Z"
@@ -386,7 +386,7 @@
                 "open_issues": 250,
                 "owner": "isocpp",
                 "repo": "CppCoreGuidelines",
-                "stars": 45502,
+                "stars": 45505,
                 "topics": []
               },
               "first_seen": "2026-08-28T16:41:17.611Z"
@@ -464,7 +464,7 @@
                 "id": 111860063,
                 "language": "C++",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T12:31:45Z",
+                "last_commit": "2026-11-29T11:32:58Z",
                 "open_issues": 226,
                 "owner": "googleapis",
                 "repo": "google-cloud-cpp",
@@ -504,7 +504,7 @@
                 "open_issues": 1066,
                 "owner": "microsoft",
                 "repo": "vcpkg",
-                "stars": 27651,
+                "stars": 27657,
                 "topics": [
                   "c",
                   "cmake",
@@ -536,7 +536,7 @@
                 "open_issues": 349,
                 "owner": "mono",
                 "repo": "CppSharp",
-                "stars": 3410,
+                "stars": 3411,
                 "topics": [
                   "bindings",
                   "bridge",
@@ -641,11 +641,11 @@
                 "id": 26038648,
                 "language": "C++",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-28T09:22:00Z",
-                "open_issues": 56,
+                "last_commit": "2026-11-28T16:34:28Z",
+                "open_issues": 57,
                 "owner": "gabime",
                 "repo": "spdlog",
-                "stars": 29843,
+                "stars": 29849,
                 "topics": [
                   "cpp",
                   "cpp11",
@@ -680,10 +680,10 @@
             "language": "Python",
             "license": "GPL-2.0",
             "last_commit": "2026-09-04T16:57:01Z",
-            "open_issues": 177,
+            "open_issues": 178,
             "owner": "virt-manager",
             "repo": "virt-manager",
-            "stars": 3318,
+            "stars": 3320,
             "topics": []
           },
           "first_seen": "2026-08-28T16:41:17.611Z"
@@ -743,10 +743,10 @@
             "language": "Rust",
             "license": null,
             "last_commit": "2026-11-28T11:19:58Z",
-            "open_issues": 200,
+            "open_issues": 203,
             "owner": "cloud-hypervisor",
             "repo": "cloud-hypervisor",
-            "stars": 6593,
+            "stars": 6597,
             "topics": [
               "cloud-workloads",
               "kvm",
@@ -772,7 +772,7 @@
             "open_issues": 4,
             "owner": "xen-project",
             "repo": "xen",
-            "stars": 864,
+            "stars": 865,
             "topics": []
           },
           "first_seen": "2026-08-28T16:41:17.611Z"
@@ -793,7 +793,7 @@
             "open_issues": 328,
             "owner": "ganeti",
             "repo": "ganeti",
-            "stars": 590,
+            "stars": 589,
             "topics": [
               "haskell",
               "kvm",
@@ -826,7 +826,7 @@
                 "language": "Python",
                 "license": "BSD-2-Clause",
                 "last_commit": "2026-11-25T17:01:08Z",
-                "open_issues": 1849,
+                "open_issues": 1851,
                 "owner": "numba",
                 "repo": "numba",
                 "stars": 11228,
@@ -885,7 +885,7 @@
                 "open_issues": 521,
                 "owner": "yahoo",
                 "repo": "CMAK",
-                "stars": 11911,
+                "stars": 11910,
                 "topics": [
                   "big-data",
                   "cluster-management",
@@ -1074,7 +1074,7 @@
                 "open_issues": 0,
                 "owner": "NVIDIA",
                 "repo": "nvidia-docker",
-                "stars": 17639,
+                "stars": 17638,
                 "topics": [
                   "cuda",
                   "docker",
@@ -1113,7 +1113,7 @@
                 "open_issues": 0,
                 "owner": "NVIDIA",
                 "repo": "nvidia-docker",
-                "stars": 17639,
+                "stars": 17638,
                 "topics": [
                   "cuda",
                   "docker",
@@ -1136,10 +1136,10 @@
                 "language": "C++",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-25T02:16:17Z",
-                "open_issues": 832,
+                "open_issues": 833,
                 "owner": "NVIDIA",
                 "repo": "cutlass",
-                "stars": 10783,
+                "stars": 10784,
                 "topics": [
                   "cpp",
                   "cuda",
@@ -1224,7 +1224,7 @@
                 "language": "Python",
                 "license": "BSD-2-Clause",
                 "last_commit": "2026-11-25T17:01:08Z",
-                "open_issues": 1849,
+                "open_issues": 1851,
                 "owner": "numba",
                 "repo": "numba",
                 "stars": 11228,
@@ -1503,7 +1503,7 @@
                 "open_issues": 521,
                 "owner": "yahoo",
                 "repo": "CMAK",
-                "stars": 11911,
+                "stars": 11910,
                 "topics": [
                   "big-data",
                   "cluster-management",
@@ -1547,7 +1547,7 @@
                 "language": "Python",
                 "license": "BSD-2-Clause",
                 "last_commit": "2026-11-25T17:01:08Z",
-                "open_issues": 1849,
+                "open_issues": 1851,
                 "owner": "numba",
                 "repo": "numba",
                 "stars": 11228,
@@ -1640,7 +1640,7 @@
                 "open_issues": 521,
                 "owner": "yahoo",
                 "repo": "CMAK",
-                "stars": 11911,
+                "stars": 11910,
                 "topics": [
                   "big-data",
                   "cluster-management",
@@ -1750,11 +1750,11 @@
                 "id": 108102826,
                 "language": "C++",
                 "license": "MIT",
-                "last_commit": "2026-11-28T11:49:45Z",
-                "open_issues": 976,
+                "last_commit": "2026-11-29T10:19:07Z",
+                "open_issues": 979,
                 "owner": "carla-simulator",
                 "repo": "carla",
-                "stars": 14721,
+                "stars": 14726,
                 "topics": [
                   "ai",
                   "artificial-intelligence",
@@ -1808,7 +1808,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T13:06:48.831Z",
+    "last_updated": "2026-11-29T13:27:48.348Z",
     "original_repository_info": {
       "archived": false,
       "description": " Advanced Matrix Extensions (AMX) Guide",
